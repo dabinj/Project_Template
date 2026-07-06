@@ -1,0 +1,42 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
+/tmp/
+working/tmp/*
+!working/tmp/.gitkeep
+
+# Large/raw data should not be committed by default
+working/rawdata/*
+!working/rawdata/.gitkeep
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.cram
+*.crai
+*.vcf.gz
+*.bcf
+
+# R/Python session artifacts
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Office temporary files
+~$*.docx
+~$*.xlsx
