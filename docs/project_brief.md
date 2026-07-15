@@ -6,11 +6,11 @@ PROJECT_NAME
 
 ## One-Sentence Goal
 
-Write the main biological or analytical question here.
+이 프로젝트의 핵심 biological 또는 analytical question을 한 문장으로 적습니다.
 
 ## Working Hypothesis
 
-Write the current hypothesis or expected result.
+현재 hypothesis 또는 예상 결과를 적습니다.
 
 ## Data Sources
 
@@ -27,5 +27,5 @@ Write the current hypothesis or expected result.
 
 ## Notes
 
-Record early decisions that affect analysis, writing, or collaboration.
+분석, writing, collaboration에 영향을 주는 초기 결정을 기록합니다.
 

@@ -8,7 +8,7 @@ PROJECT_NAME
 
 - Primary target:
 - Backup target:
-- Important author guideline constraints:
+- 중요한 author guideline 제약:
 
 ## Manuscript Files
 
@@ -18,7 +18,7 @@ PROJECT_NAME
 
 ## Results Outline
 
-Write one subsection per main figure.
+Main figure 하나당 subsection 하나를 작성합니다.
 
 1. Figure 1:
 2. Figure 2:
@@ -26,10 +26,10 @@ Write one subsection per main figure.
 
 ## Introduction Logic
 
-- What is known:
-- What is missing:
-- Why this question matters:
-- What this study does:
+- 알려진 것:
+- 아직 부족한 것:
+- 이 질문이 중요한 이유:
+- 이 연구가 하는 일:
 
 ## Discussion Logic
 
@@ -41,5 +41,5 @@ Write one subsection per main figure.
 
 ## Methods Notes
 
-Record analysis and experimental details while the work is being done.
+분석과 실험 세부사항은 작업을 진행하는 동안 바로 기록합니다.
 

@@ -1,15 +1,15 @@
 # Working Folder
 
-This folder is for active analysis work.
+이 folder는 active analysis work를 위한 공간입니다.
 
-Use it for:
+여기에 둘 것:
 
-- raw data links or local raw data placeholders
-- exploratory scripts
-- intermediate results
-- logs
-- temporary files
-- failed or alternative analysis attempts
+- raw data link 또는 local raw data placeholder
+- exploratory script
+- intermediate result
+- log
+- temporary file
+- 실패했거나 대안으로 시도한 analysis
 
-Do not treat this folder as manuscript-ready. Final selected summary data, figures, tables, and reproducible output scripts belong in `paper_PROJECT_NAME/`.
+이 folder를 manuscript-ready 공간으로 사용하지 않습니다. 최종 선택된 summary data, figure, table, reproducible output script는 `paper_PROJECT_NAME/`에 둡니다.
 

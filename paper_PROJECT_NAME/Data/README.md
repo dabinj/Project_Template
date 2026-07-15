@@ -1,13 +1,13 @@
 # Paper Data
 
-Store only lightweight summary data needed to regenerate manuscript figures and tables.
+Manuscript figure와 table을 재생성하는 데 필요한 가벼운 summary data만 저장합니다.
 
-Examples:
+예시:
 
-- sample metadata tables
-- processed count matrices
-- statistics tables
-- plotting input tables
+- sample metadata table
+- processed count matrix
+- statistics table
+- plotting input table
 
-Do not store large raw sequencing data here.
+큰 raw sequencing data는 여기에 저장하지 않습니다.
 

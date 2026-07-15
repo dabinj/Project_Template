@@ -1,36 +1,35 @@
 # Codex Project Instructions
 
-When working in this repository, follow `PROJECT_RULES.md` and `START_CHECKLIST.md`.
+이 repository에서 작업할 때는 `DIRECTORY_RULES.md`, `PROJECT_RULES.md`, `START_CHECKLIST.md`를 따른다.
 
 ## Default Behavior
 
-- Keep analysis work in `working/`.
-- Keep manuscript-ready outputs in `paper_PROJECT_NAME/` or `review_PROJECT_NAME/`.
-- Do not place raw data, large binaries, or exploratory clutter in the paper folder.
-- Do not create filenames containing `final`.
-- Prefer reproducible scripts over manual-only outputs.
-- When adding a new figure or table, also add or update the corresponding script in the paper folder's `Scripts/` directory.
+- 분석 작업은 `working/`에 둔다.
+- Manuscript-ready output은 `paper_PROJECT_NAME/` 또는 `review_PROJECT_NAME/`에 둔다.
+- Raw data, 큰 binary file, 탐색 분석 중 생긴 파일을 paper folder에 넣지 않는다.
+- Filename에 `final` 또는 `최종`을 만들지 않는다.
+- 수동으로만 만든 output보다 재현 가능한 script를 우선한다.
+- 새 figure나 table을 추가할 때는 paper folder의 `Scripts/`에 대응 script를 추가하거나 업데이트한다.
 
 ## New Project Setup
 
-For a new paper project, run:
+새 paper project는 다음 명령으로 시작한다.
 
 ```bash
 bash scripts/init_project.sh PROJECT_NAME
 ```
 
-For a review project, run:
+Review project는 다음 명령으로 시작한다.
 
 ```bash
 bash scripts/init_project.sh PROJECT_NAME review
 ```
 
-After initialization, use the project-specific folder name in all documentation and scripts.
+초기화 이후에는 모든 문서와 script에서 프로젝트별 folder name을 사용한다.
 
 ## Editing Discipline
 
-- Keep edits scoped to the requested project setup or analysis task.
-- Do not move old official versions unless explicitly versioning a new file.
-- Do not delete user data or generated analysis outputs without explicit confirmation.
-- Update checklist and planning docs when project setup decisions change.
-
+- 요청받은 project setup 또는 analysis task 범위 안에서만 수정한다.
+- 새 version을 만들기 위한 작업이 아니라면 old official version을 이동하지 않는다.
+- User data나 생성된 analysis output을 명시적 확인 없이 삭제하지 않는다.
+- Project setup decision이 바뀌면 checklist와 planning document를 업데이트한다.

@@ -1,15 +1,15 @@
 # paper_PROJECT_NAME
 
-This is the manuscript-ready paper folder.
+이 folder는 manuscript-ready paper folder입니다.
 
-Only keep current paper assets here:
+여기에는 현재 논문에 필요한 paper asset만 둡니다.
 
-- current main figures
-- current supplementary figures
-- current supplementary tables
+- current main figure
+- current supplementary figure
+- current supplementary table
 - lightweight summary data
-- scripts that regenerate paper figures and tables
-- current manuscript files
+- paper figure와 table을 재생성하는 script
+- current manuscript file
 
-Raw data, exploratory scripts, and intermediate files stay in `../working/`.
+Raw data, exploratory script, intermediate file은 `../working/`에 둡니다.
 
