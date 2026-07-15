@@ -28,6 +28,7 @@ bash scripts/init_project.sh PROJECT_NAME review
 ├── DIRECTORY_RULES.md
 ├── PROJECT_RULES.md
 ├── START_CHECKLIST.md
+├── WRITING_RULES.md
 ├── docs/
 ├── paper_PROJECT_NAME/
 ├── scripts/
@@ -44,3 +45,5 @@ bash scripts/init_project.sh PROJECT_NAME review
 큰 raw data나 탐색 분석 중 생긴 파일을 paper folder에 넣지 않습니다.
 
 Directory별 세부 배치 규칙은 `DIRECTORY_RULES.md`를 따릅니다.
+
+결과 해석과 논문 섹션별 작성 규칙은 `WRITING_RULES.md`를 따릅니다.

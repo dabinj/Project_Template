@@ -1,6 +1,6 @@
 # Codex Project Instructions
 
-이 repository에서 작업할 때는 `DIRECTORY_RULES.md`, `PROJECT_RULES.md`, `START_CHECKLIST.md`를 따른다.
+이 repository에서 작업할 때는 `DIRECTORY_RULES.md`, `PROJECT_RULES.md`, `START_CHECKLIST.md`, `WRITING_RULES.md`를 따른다.
 
 ## Default Behavior
 
@@ -10,6 +10,8 @@
 - Filename에 `final` 또는 `최종`을 만들지 않는다.
 - 수동으로만 만든 output보다 재현 가능한 script를 우선한다.
 - 새 figure나 table을 추가할 때는 paper folder의 `Scripts/`에 대응 script를 추가하거나 업데이트한다.
+- Results를 작성할 때는 Figure 1개당 Results subsection 1개를 기본 단위로 삼는다.
+- Introduction과 Discussion은 Results logic이 정리된 뒤 서로 대응되게 작성한다.
 
 ## New Project Setup
 
