@@ -1,6 +1,6 @@
 # 결과 해석 및 논문 섹션별 작성 규칙
 
-이 문서는 `chaek-union/how-to-write-paper`의 `chapter2.md`를 기반으로, 분석 결과를 해석하고 논문의 각 부분을 작성하는 규칙을 정리한 문서입니다.
+이 문서는 `chaek-union/how-to-write-paper` 전체 가이드의 workflow를 기반으로, 분석 결과를 해석하고 논문의 각 부분을 작성하는 규칙을 정리한 문서입니다.
 
 기반 원칙:
 
@@ -10,7 +10,22 @@
 - Methods는 분석과 병렬로 기록한다.
 - Introduction과 Discussion은 서로 연결되므로 Results logic이 정리된 뒤 함께 작성한다.
 
-원문 참고: https://github.com/chaek-union/how-to-write-paper/blob/main/chapters/chapter2.md
+원문 참고: https://github.com/chaek-union/how-to-write-paper
+
+## 0. Guide-derived writing discipline
+
+`how-to-write-paper`의 전체 장을 이 템플릿에서는 다음 규칙으로 적용한다.
+
+- Figure는 논문의 설계도다. 완성된 결과만 기다리지 말고 skeleton figure와 panel message를 먼저 잡는다.
+- Results는 `무엇을 발견했는가`만 쓴다. 분석 수행 과정, tool 사용법, parameter는 Methods로 보낸다.
+- Results subsection 제목은 분석명이 아니라 발견을 담는다.
+- 핵심 용어는 초반에 정의하고 manuscript, figure legend, supplementary material에서 같은 용어를 유지한다.
+- 각 paragraph는 하나의 message만 갖고, 첫 문장은 가능하면 topic sentence가 되게 한다.
+- AI가 만든 문장은 과장, 모호한 수사, 불필요한 `notably`, `surprisingly`, `collectively`류 요약문을 제거한 뒤 쓴다.
+- Introduction은 broad context -> gap -> objective로 좁히고, Introduction에서 던진 질문은 Results와 Discussion에서 반드시 회수한다.
+- Discussion은 Results 반복이 아니라 main finding의 의미, literature와의 관계, limitation, future direction을 정리한다.
+- Limitation은 반성문처럼 나열하지 않고, 어떤 결론에 영향을 줄 수 있는지와 어떤 검증/보완이 가능한지를 같이 쓴다.
+- Reference 조사는 프로젝트 단위로 관리하고, high-quality review로 큰 흐름을 잡은 뒤 primary research article로 핵심 근거를 채운다.
 
 ## 1. 전체 작성 순서
 
@@ -141,6 +156,7 @@ Table S1 -> sample/data description에서 언급
 - Figure panel을 순서대로 따라가되, 단순 panel 설명으로 끝내지 않는다.
 - Supplementary Figure/Table은 main claim을 지지하는 위치에서 호출한다.
 - 각 subsection 마지막에 좁은 결론을 쓴다.
+- 결과 claim은 대응하는 Figure/Table, summary statistic, script 또는 Methods note로 추적 가능해야 한다.
 
 ### Results에서 피할 것
 
@@ -149,6 +165,9 @@ Table S1 -> sample/data description에서 언급
 - Figure에 없는 내용을 주장하는 것.
 - 통계적으로 약한 결과를 확정적으로 표현하는 것.
 - 모든 panel을 기계적으로 나열하는 것.
+- `Heatmap analysis revealed`, `DESeq2 showed`, `GO analysis demonstrated`처럼 tool이나 분석명을 주어로 쓰는 것.
+- `To identify A, we performed analysis B and found A`처럼 순환 구조로 쓰는 것.
+- `notably`, `surprisingly`, `collectively`, `altogether` 같은 수사를 습관적으로 붙이는 것.
 
 ## 5. Methods 작성 규칙
 
@@ -165,6 +184,8 @@ Methods에 들어갈 내용:
 - multiple testing correction
 - visualization 방법
 - 재현에 필요한 parameter
+- input dataset, candidate set, run date, code commit 또는 script version
+- random seed, sample order, rerun condition처럼 결과 재현에 영향을 줄 수 있는 조건
 
 Methods 작성 원칙:
 
@@ -172,6 +193,7 @@ Methods 작성 원칙:
 - 분석 script를 만들거나 수정할 때 Methods note도 함께 업데이트한다.
 - Results에서 언급한 모든 분석은 Methods에서 재현 가능해야 한다.
 - 독자가 같은 data와 code로 같은 결과를 만들 수 있을 정도로 구체적으로 쓴다.
+- 수치가 조금이라도 달라질 수 있는 분석은 input, version, execution condition을 함께 고정한다.
 
 Methods에 쓰지 않는 것:
 
@@ -211,6 +233,7 @@ Introduction의 마지막 문단은 Results의 첫 번째 Figure로 자연스럽
 - Results에 나오지 않는 문제를 크게 제기하는 것.
 - Discussion에서 다룰 해석을 미리 길게 쓰는 것.
 - 논문의 실제 결과보다 큰 claim을 약속하는 것.
+- 이후 Results와 Discussion에서 회수하지 않을 개념을 크게 제시하는 것.
 
 ## 7. Discussion 작성 규칙
 
@@ -244,6 +267,8 @@ Discussion에서 해야 할 것:
 - 기존 문헌과 연결한다.
 - limitation을 숨기지 않는다.
 - future work는 구체적이고 현실적으로 쓴다.
+- primary finding, secondary finding, negative finding의 위계를 구분한다.
+- 연구의 강점과 trade-off를 함께 쓴다.
 
 Discussion에서 피할 것:
 
@@ -251,6 +276,7 @@ Discussion에서 피할 것:
 - 결과에 없는 causal claim을 하는 것.
 - limitation 없이 과장된 conclusion을 쓰는 것.
 - 새로운 결과를 처음으로 소개하는 것.
+- future direction을 저자의 구체적 계획서처럼 쓰는 것.
 
 ## 8. Abstract 작성 규칙
 
@@ -369,6 +395,7 @@ Methods를 쓰기 전:
 - [ ] QC 기준을 기록했다.
 - [ ] 주요 parameter를 기록했다.
 - [ ] 통계 방법을 기록했다.
+- [ ] input dataset, candidate set, run condition, script version을 기록했다.
 
 Introduction/Discussion을 쓰기 전:
 
@@ -384,4 +411,3 @@ Introduction/Discussion을 쓰기 전:
 - [ ] Supplementary 자료 번호와 본문 호출이 일치한다.
 - [ ] Abstract에는 본문에 없는 결과가 없다.
 - [ ] Title이 실제 결과보다 과장되어 있지 않다.
-

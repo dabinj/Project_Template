@@ -30,8 +30,16 @@
 
 - [ ] `docs/manuscript_plan.md`에 working title과 outline을 적었다.
 - [ ] 분석을 진행하면서 Methods note를 기록하고 있다.
+- [ ] 분석 input, metric, run condition, code/script version 기록 방식을 정했다.
 - [ ] Target journal 또는 journal tier를 논의했다.
 - [ ] Author와 collaborator role을 `docs/authorship.md`에 기록했다.
+
+## Literature Setup
+
+- [ ] `docs/literature_plan.md`에 핵심 review 3-5편을 기록했다.
+- [ ] `docs/literature_plan.md`에 core primary article 10-15편을 기록했다.
+- [ ] Target journal 최근 논문 5편의 Introduction/Results/Discussion 스타일을 확인했다.
+- [ ] Reference manager 또는 bibliography file 관리 방식을 정했다.
 
 ## Reproducibility
 
@@ -39,6 +47,7 @@
 - [ ] 모든 supplementary table은 대응하는 script를 가지고 있거나 만들 계획이 있다.
 - [ ] `paper_PROJECT_NAME/Data/`에는 가벼운 summary data만 둔다.
 - [ ] Large raw data는 Git에서 제외한다.
+- [ ] Results claim마다 대응 figure/table/script를 연결할 수 있다.
 
 ## Collaboration
 
@@ -46,4 +55,3 @@
 - [ ] Collaborator에게 공식 version naming 규칙을 설명했다.
 - [ ] Collaborator에게 Track Changes 규칙을 설명했다.
 - [ ] Reviewer file에는 initials를 붙인다.
-

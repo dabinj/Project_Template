@@ -44,6 +44,10 @@ bash scripts/init_project.sh PROJECT_NAME review
 
 큰 raw data나 탐색 분석 중 생긴 파일을 paper folder에 넣지 않습니다.
 
+논문 작성은 `how-to-write-paper` 가이드의 figure-first workflow를 따릅니다. Main Figure 2개 이상과 Table S1을 초반에 준비하고, Figure별 Results subsection, Methods note, Introduction-Discussion logic을 연결해 작성합니다.
+
 Directory별 세부 배치 규칙은 `DIRECTORY_RULES.md`를 따릅니다.
 
 결과 해석과 논문 섹션별 작성 규칙은 `WRITING_RULES.md`를 따릅니다.
+
+문헌 조사와 target journal style note는 `docs/literature_plan.md`에 기록합니다.

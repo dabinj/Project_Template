@@ -1,6 +1,6 @@
 # Project Rules
 
-이 규칙은 `chaek-union/how-to-write-paper`의 `chapter2.md` workflow를 기반으로 정리한 논문/분석 프로젝트 시작 규칙입니다.
+이 규칙은 `chaek-union/how-to-write-paper` workflow를 기반으로 정리한 논문/분석 프로젝트 시작 규칙입니다.
 
 ## 1. Folder 분리
 
@@ -105,3 +105,37 @@ Review 반영 시:
 - Track Changes 없이 다른 사람의 manuscript를 수정하는 것.
 - Version plan 없이 여러 collaborator가 같은 공식 파일을 동시에 수정하는 것.
 
+## 9. Evidence rules
+
+논문 claim과 evidence를 항상 연결합니다.
+
+- Results claim은 figure/table, statistic, input data, script, Methods note가 있을 때만 씁니다.
+- Workflow 또는 method claim은 실제 실행 가능한 script, documented command, parameter가 있을 때만 씁니다.
+- 구현되지 않았거나 계획 단계인 분석은 Results claim으로 쓰지 않습니다.
+- 같은 분석을 다시 실행했을 때 값이 변할 수 있으면 seed, version, input order, sample set, dependency version을 기록합니다.
+
+Paper output을 paper folder로 승격하기 전 확인할 항목:
+
+- `working/`에 exploratory source와 log가 남아 있다.
+- `paper_PROJECT_NAME/Data/`에는 재생성에 필요한 가벼운 summary input만 있다.
+- `paper_PROJECT_NAME/Scripts/`에서 figure/table을 다시 만들 수 있다.
+- Figure/Table legend가 metric, n, group, statistical test 또는 analysis condition을 설명한다.
+
+## 10. Structure change rule
+
+이 템플릿을 기반으로 한 프로젝트의 디렉토리 구조는 진행 중 바뀔 수 있습니다. 다만 구조를 바꿀 때는 다음 순서를 지킵니다.
+
+1. `DIRECTORY_RULES.md`에 새 구조와 file placement 기준을 먼저 기록한다.
+2. 기존 official output과 old version을 삭제하지 않고 이동 경로를 남긴다.
+3. `README.md`, `AGENTS.md`, `START_CHECKLIST.md`, 관련 `docs/` 문서를 함께 업데이트한다.
+4. Raw/intermediate/exploratory 영역과 manuscript-ready 영역의 경계는 유지한다.
+
+## 11. Literature and reference rule
+
+Reference 조사는 프로젝트 단위로 관리합니다.
+
+- High-quality review 3-5편으로 field map과 gap을 잡는다.
+- Core primary research article 10-15편으로 방법, 비교 대상, 결과 해석 근거를 채운다.
+- 최근 1-2년 논문은 투고 전 다시 업데이트한다.
+- Reference note에는 각 논문이 Introduction, Methods, Results interpretation, Discussion 중 어디에 쓰일지 기록한다.
+- Predatory 또는 심사 기준이 불명확한 자료는 핵심 근거로 쓰지 않는다.

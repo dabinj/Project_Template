@@ -248,6 +248,7 @@ utils.R
 
 ```text
 docs/
+├── literature_plan.md
 ├── authorship.md
 ├── figure_plan.md
 ├── manuscript_plan.md
@@ -257,6 +258,10 @@ docs/
 ### `docs/project_brief.md`
 
 Project의 핵심 질문, hypothesis, data source, main output을 기록합니다.
+
+### `docs/literature_plan.md`
+
+Reference 조사, 핵심 리뷰/원저 논문, target journal style, Introduction gap 근거를 기록합니다.
 
 ### `docs/figure_plan.md`
 
@@ -313,7 +318,18 @@ scripts/
 
 위 질문에 답할 수 없다면 folder를 새로 만들기 전에 `PROJECT_RULES.md`와 이 문서를 먼저 업데이트합니다.
 
-## 8. 금지 규칙
+## 8. 구조 변경 절차
+
+프로젝트 진행 중 구조를 바꿀 수 있지만, raw/intermediate/exploratory 영역과 manuscript-ready 영역의 경계는 유지합니다.
+
+구조 변경 시:
+
+1. 새 folder의 역할과 file placement 기준을 이 문서에 먼저 추가합니다.
+2. 기존 official file은 삭제하지 않고 가장 가까운 `old/` folder 또는 명시된 archive 위치로 이동합니다.
+3. `README.md`, `AGENTS.md`, `START_CHECKLIST.md`, 관련 `docs/` 문서의 경로 예시를 함께 수정합니다.
+4. Paper output을 재현하는 script 경로가 깨졌는지 확인합니다.
+
+## 9. 금지 규칙
 
 - Raw data를 `paper_PROJECT_NAME/`에 넣지 않습니다.
 - Manuscript-ready output을 `working/results/`에 방치하지 않습니다.
@@ -321,4 +337,3 @@ scripts/
 - `tmp/`에 중요한 결과를 유일한 copy로 보관하지 않습니다.
 - 같은 목적의 folder를 여러 이름으로 중복 생성하지 않습니다.
 - Figure/table output과 생성 script를 분리된 상태로 방치하지 않습니다.
-

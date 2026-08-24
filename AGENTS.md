@@ -12,6 +12,8 @@
 - 새 figure나 table을 추가할 때는 paper folder의 `Scripts/`에 대응 script를 추가하거나 업데이트한다.
 - Results를 작성할 때는 Figure 1개당 Results subsection 1개를 기본 단위로 삼는다.
 - Introduction과 Discussion은 Results logic이 정리된 뒤 서로 대응되게 작성한다.
+- Results claim은 대응하는 figure/table, statistic, Methods note, script로 추적 가능해야 한다.
+- Reference 조사는 `docs/literature_plan.md`에 프로젝트 단위로 기록한다.
 
 ## New Project Setup
 
@@ -35,3 +37,5 @@ bash scripts/init_project.sh PROJECT_NAME review
 - 새 version을 만들기 위한 작업이 아니라면 old official version을 이동하지 않는다.
 - User data나 생성된 analysis output을 명시적 확인 없이 삭제하지 않는다.
 - Project setup decision이 바뀌면 checklist와 planning document를 업데이트한다.
+- Directory 구조를 바꿀 때는 `DIRECTORY_RULES.md`를 먼저 또는 같은 commit에서 업데이트한다.
+- Writing 규칙이 바뀌면 `WRITING_RULES.md`와 관련 `docs/` plan을 함께 업데이트한다.
